@@ -182,10 +182,10 @@ This project is licensed under the MIT License. You can find the license details
 
 ## Contacts
 
-Yurii Dorosh
+Malik Hamza Shabbir
 
 [![Telegram Badge](https://img.shields.io/badge/--blue?style=social&logo=telegram&link=https://t.me/s11nd8r)](https://t.me/s11nd8r)<br>
-[![Gmail Badge](https://img.shields.io/badge/contact.yuriidorosh@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:contact.yuriidorosh@gmail.com)](mailto:contact.yuriidorosh@gmail.com)
+[![Gmail Badge](https://img.shields.io/badge/contact.hamzadevtech01@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:contact.hamzadevtech01@gmail.com)](mailto:contact.hamzadevtech01@gmail.com)
 <p align='left'>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>

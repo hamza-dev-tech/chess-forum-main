@@ -2,7 +2,7 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://github.com/YuriiDorosh/chess-forum">
+  <a href="https://github.com/hamza-dev-tech/chess-forum-main">
     <img src="doc/readme_content/index.png" alt="Logo">
   </a>
 
